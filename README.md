@@ -10,6 +10,11 @@ I build production-ready business software — ERP systems, Telegram bots and mo
 
 ---
 
+### 🌐 Portfolio
+
+This repository also holds the source of my portfolio website: 6 production systems with case studies and screenshots.
+Built with TanStack Start (SSR), React 19, Tailwind CSS v4 and Motion. How to run it: [docs/PORTFOLIO.md](docs/PORTFOLIO.md).
+
 ### 🧑‍💻 About me
 
 - 🏗️ Designing and building **MEDIX** — a modular ERP for pharmaceutical wholesale distribution (Java 25, Spring Boot 4, Spring Modulith, PostgreSQL, Next.js 16).
