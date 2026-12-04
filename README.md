@@ -3,7 +3,7 @@
 I build production-ready business software — ERP systems, Telegram bots and mobile apps.</p>
 
 <p align="center">
-  <a href="mailto:azizbekazizbek2033@gmail.com"><img src="https://img.shields.io/badge/Email-azizbekazizbek2033%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:azizbekxudoyberdiyev4423@gmail.com"><img src="https://img.shields.io/badge/Email-azizbekxudoyberdiyev4423%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Location-Tashkent%2C%20Uzbekistan-0A66C2?style=flat&logo=googlemaps&logoColor=white" alt="Tashkent"/>
   <img src="https://img.shields.io/badge/Open%20to-Full--time%20%7C%20Freelance-2EA44F?style=flat" alt="Open to work"/>
 </p>
@@ -70,4 +70,4 @@ Serverless Telegram channel autoposter: admin approves each post and sets a pric
 ### 📫 Let's work together
 
 I'm open to **full-time roles** (Java / Full-Stack) and **freelance projects**.
-Write to me at **[azizbekazizbek2033@gmail.com](mailto:azizbekazizbek2033@gmail.com)**.
+Write to me at **[azizbekxudoyberdiyev4423@gmail.com](mailto:azizbekxudoyberdiyev4423@gmail.com)**.
