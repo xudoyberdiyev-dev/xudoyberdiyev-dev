@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Domen paydo bo'lgach quyidagi qatorni yoqing (# ni olib tashlang):
-# Sitemap: https://SIZNING-DOMEN/sitemap.xml
+Sitemap: https://portfolio-production-bbe296b6.up.railway.app/sitemap.xml

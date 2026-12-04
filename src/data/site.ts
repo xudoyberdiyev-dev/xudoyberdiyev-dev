@@ -25,7 +25,7 @@ export const SITE = {
    * Bo'sh bo'lsa canonical, og:image va sitemap qo'shilmaydi —
    * domen (yoki hosting bergan manzil) paydo bo'lgach shu yerga yozing.
    */
-  url: "",
+  url: "https://portfolio-production-bbe296b6.up.railway.app",
 
   /** Haqiqiy rasmingiz: faylni public/ ga qo'ying va yo'lini yozing, masalan "/photo.jpg" */
   photo: "",

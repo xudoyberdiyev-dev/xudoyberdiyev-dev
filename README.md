@@ -12,6 +12,8 @@ I build production-ready business software — ERP systems, Telegram bots and mo
 
 ### 🌐 Portfolio
 
+**Live: [portfolio-production-bbe296b6.up.railway.app](https://portfolio-production-bbe296b6.up.railway.app)**
+
 This repository also holds the source of my portfolio website: 6 production systems with case studies and screenshots.
 Built with TanStack Start (SSR), React 19, Tailwind CSS v4 and Motion. How to run it: [docs/PORTFOLIO.md](docs/PORTFOLIO.md).
 
